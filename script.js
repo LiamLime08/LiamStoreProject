@@ -1,8 +1,12 @@
 document.addEventListener("DOMContentLoaded", () => {
-    var menuBtn = document.querySelector("nav i");
+    var menu = document.querySelector("nav");
     var links = document.querySelectorAll("nav a");
 
-    menuBtn.addEventListener("click", () => {
+    menu.addEventListener("click", (event) => {
+        if (!event.target.closest(".fa-bars")) {
+            return;
+        }
+
         links.forEach((a) => {
             a.classList.toggle("menu");
         });
