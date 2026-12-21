@@ -1,1 +1,0 @@
-# StoreProjectIND24

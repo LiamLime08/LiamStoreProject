@@ -1,13 +1,371 @@
+@import url("https://cdnjs.cloudflare.com/ajax/libs/font-awesome/4.7.0/css/font-awesome.min.css");
+
+:root {
+    --bgcolor: lime;
+    --accolor: yellow;
+    --textcolor: green;
+}
+
 /* Desktop and laptop css */
+*,
+*::before,
+*::after {
+    box-sizing: border-box;
+}
 
+p,
+h1,
+h2,
+h3,
+h4,
+a,
+div {
+    font-family:
+        system-ui,
+        -apple-system,
+        BlinkMacSystemFont,
+        "Segoe UI",
+        Roboto,
+        Oxygen,
+        Ubuntu,
+        Cantarell,
+        "Open Sans",
+        "Helvetica Neue",
+        sans-serif;
+}
 
+body {
+    display: flex;
+    flex-direction: row;
+    margin: 0;
+    flex-wrap: wrap;
+}
 
+header {
+    width: 100dvw;
+    height: 20dvh;
+    background-image: url("imgs/Logo.png");
+    background-position: top;
+    background-size: contain;
+    background-repeat: no-repeat;
+    background-color: #545253;
+    border-radius: 0px 0px 20px 20px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
 
+header div {
+    margin-left: 8dvw;
+}
 
+.headtext {
+    color: #34c759;
+}
 
+nav {
+    width: 20%;
+    height: 70dvh;
+    position: relative;
+    z-index: 0;
+    margin-top: 1%;
+    padding: 20px;
+    display: flex;
+    flex-direction: column;
+    align-items: center;
+    position: sticky;
+    top: 5dvh;
+    margin-bottom: 26dvh;
+    background-image: linear-gradient(to bottom, #545253, #545253, #ffffff);
+    border-radius: 20px 0px 0px 20px;
+}
+
+.menu {
+    transform: translateX(-150%);
+}
+
+nav a {
+    width: 75%;
+    text-decoration: none;
+    font-size: 20px;
+    margin-top: 3%;
+    padding: 8px;
+    text-align: center;
+    border-radius: 5px;
+    background-color: #ffffff7f;
+    color: #002d57;
+    transition:
+        width 0.5s,
+        background-color 0.5s,
+        transform 0.5s;
+}
+
+nav a:hover {
+    width: 80%;
+    background-color: #34c759;
+    animation: hoverAni 0.5s ease-in-out;
+}
+
+nav i {
+    margin-right: auto;
+    margin-left: 15%;
+    padding: 0 5px 0 5px;
+    font-size: 30px !important;
+}
+/*
+@keyframes hoverAni {
+    0% {
+        background-color: #ffffff7f;
+        width: 70%;
+    }
+    50% {
+
+    }
+    100% {
+        width: 80%;
+        background-color: burlywood;
+    }
+}
+*/
+main {
+    width: 80%;
+    height: auto;
+    text-align: center;
+}
+
+footer {
+    display: flex;
+    position: relative;
+    z-index: 1;
+    width: 100dvw;
+    min-height: 25dvh;
+    text-align: center;
+    background-image: linear-gradient(to top, #545253, #ffffff);
+}
+
+footer div {
+    flex: 1;
+    border: 2px solid #545253;
+    border-radius: 15px 15px 0 0;
+}
+
+footer p {
+    text-align: left;
+    padding-left: 20px;
+}
+
+.footrow {
+    display: flex;
+    align-items: center;
+    padding-left: 20px;
+    margin-bottom: 10px;
+}
+
+.footrow p {
+    margin: 0;
+    padding-left: 10px;
+}
+
+.footleft {
+    margin-left: 8dvw;
+    margin-right: 20px;
+}
+
+.footright {
+    margin-right: 8dvw;
+    margin-left: 20px;
+}
+
+.items {
+    display: flex;
+    flex-wrap: wrap;
+    justify-content: center;
+}
+
+.item {
+    width: 200px;
+    height: min-content;
+    margin: 20px;
+    border-radius: 5px;
+}
+
+.item img {
+    width: 100%;
+}
+
+.item h3 {
+    font-size: 16px;
+    margin: 0;
+    text-align: center;
+}
+
+.item p {
+    font-weight: 600;
+}
+
+.item a {
+    display: block;
+    text-align: center;
+    padding: 5px;
+    background-color: #000;
+    color: white;
+    text-decoration: none;
+    font-weight: 600;
+    border-radius: 5px;
+}
+
+.item:hover {
+    box-shadow: 0px 2px 4px black;
+}
+
+#vagn {
+    align-self: center;
+    display: flex;
+    flex-flow: column;
+    width: 80%;
+    margin-left: auto;
+    margin-right: auto;
+    margin-top: 10dvh;
+    margin-bottom: 10dvh;
+}
+
+.row {
+    height: 100px;
+    width: 100%;
+    display: flex;
+    flex-wrap: nowrap;
+    justify-content: space-between;
+}
+.row img {
+    height: 100%;
+}
+
+.row > * {
+    align-self: center;
+    font-size: 40px;
+}
+
+.row svg {
+    height: 70px;
+}
+
+#pay {
+    background-color: #34c759;
+    padding: 10px;
+    outline-color: lightgray;
+    outline-style: outset;
+}
+
+#back {
+    background-color: yellow;
+    padding: 10px;
+    outline-color: lightgray;
+    outline-style: outset;
+}
+
+.aboutrow {
+    display: flex;
+    flex-wrap: wrap;
+}
+
+.aboutrow img {
+    width: 100%;
+    object-fit: scale-down;
+    border-radius: 5px;
+}
+
+.aboutrow section {
+    flex: 1;
+    margin: 20px;
+    padding: 25px;
+    padding-bottom: 0px;
+    background-color: var(--accentcolor);
+    border-radius: 10px;
+    box-shadow: 0 0 10px black;
+    display: flex;
+    flex-direction: column;
+}
+
+#liam {
+    margin-top: auto;
+}
+
+.aboutrow h4 {
+    margin-top: 0;
+}
+
+.itemDetails {
+    width: 80dvw;
+    display: flex;
+    flex-direction: row;
+    flex-wrap: wrap;
+}
+
+.itemDetails h2 {
+    width: 100%;
+    margin-bottom: 0;
+    border: 1px solid black;
+    padding: 0;
+}
+
+.itemDetails img {
+    width: 20dvw;
+    height: auto;
+    border: 1px solid black;
+}
+
+.itemDetails p {
+    padding: 20px;
+    font-weight: 700;
+    border: 1px solid black;
+    margin: 0;
+}
+
+.itemDetails span {
+    font-size: 40px;
+    font-weight: 900;
+    width: 100%;
+    border: 1px solid black;
+}
 
 /* Mobile css via mediaquery */
-@media screen and (max-width: 600px) 
-{
-    
+@media screen and (max-width: 700px) {
+    nav {
+        width: 100dvw;
+        height: 100%;
+        position: static;
+        margin-bottom: 20px;
+    }
+    main {
+        width: 100dvw;
+    }
+    footer {
+        flex-direction: column;
+    }
+    .aboutrow {
+        flex-direction: column;
+    }
+    .footleft {
+        margin: 0;
+        border-radius: 15px;
+    }
+    .footcenter {
+        border-radius: 15px;
+    }
+    .footright {
+        margin: 0;
+    }
+    .row {
+        flex-wrap: wrap;
+        height: auto;
+    }
+    .row img {
+        height: 15dvh;
+    }
+    #vagn {
+        width: 90%;
+    }
+    header div {
+        display: none;
+    }
 }
